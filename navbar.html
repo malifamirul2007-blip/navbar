@@ -1,0 +1,110 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>navbar</title>
+    
+    <style>
+
+        body {
+            background: linear-gradient(135deg, #141e30, #243b55);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            padding-top: 50px;
+            font-family: Arial, sans-serif;
+        }
+
+        .navbar {
+            position:relative;
+            padding: 15px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 60px;
+            box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+            backdrop-filter: blur(15px);
+            border: 0.5px solid #ccc;
+        }
+
+        /* Tambahan coding */
+
+        .navbar ul {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            list-style: none;
+            margin: 0;
+            padding: 0;
+        }
+
+        .navbar ul li a {
+            text-decoration: none;
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            padding: 12px 20px;
+            display: block;
+            border-radius: 30px;
+            transition: 0.4s;
+        }
+
+        .navbar ul li a:hover {
+            background: white;
+            color: #243b55;
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(255,255,255,0.3);
+        }
+
+        .navbar ul li a:active {
+            transform: scale(0.95);
+        }
+
+        .indicator {
+            position: absolute;
+            height: 4px;
+            width: 0;
+            background: #00d4ff;
+            bottom: 5px;
+            left: 20px;
+            border-radius: 10px;
+            transition: 0.4s;
+        }
+
+        /* Responsive untuk telefon */
+
+        @media (max-width: 600px) {
+            .navbar {
+                padding: 10px;
+            }
+
+            .navbar ul {
+                gap: 0;
+            }
+
+            .navbar ul li a {
+                padding: 10px 8px;
+                font-size: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+<body>
+    <nav class="navbar">
+        <ul>
+
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+            <li><a href="#">Services</a></li>
+            <li><a href="#">Contact</a></li>
+            <li><a href="#">Portfolio</a></li>
+            <div class="indicator"></div>
+
+        </ul>
+    </nav>
+</body>
+</html>
+```
